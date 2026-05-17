@@ -1,0 +1,4 @@
+/home/dima/chukchaaa/workspace/solver/build/CMakeFiles/package.dir
+/home/dima/chukchaaa/workspace/solver/build/CMakeFiles/package_source.dir
+/home/dima/chukchaaa/workspace/solver/build/CMakeFiles/edit_cache.dir
+/home/dima/chukchaaa/workspace/solver/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,10 @@
+Architecture: amd64
+Description: Quadratic equation solver
+ A simple program to solve quadratic equations
+Maintainer: chukchaaa@gmail.com
+Package: solver
+Priority: optional
+Section: devel
+Version: 1.0.0
+Installed-Size: 671
+
